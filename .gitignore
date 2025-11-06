@@ -1,6 +1,8 @@
 ### Vert.x ###
 .vertx/
 
+build
+
 ### Eclipse ###
 
 .metadata
